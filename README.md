@@ -1,7 +1,7 @@
 # GAS-LEAK-DETECTION-SYSTEM-USING-GAS-SENSOR
 
 ## Aim:
-	To measure the air quality using Gas Sensor  MQ-2 with Arduino UNO Board/ESP-32 using Tinker CAD.
+	To measure air quality using the MQ-2 gas sensor with an Arduino UNO Board/ESP-32 in Tinkercad.
 
 ## Hardware / Software Tools required:
 	PC/ Laptop with Internet connection
